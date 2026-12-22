@@ -2,7 +2,7 @@
 
 # 👋 Hello, I'm Shushay Kebedew
 
-### Full-Stack Developer • React • Next.js • Node.js • AI Automation
+### Software Developer • React • Next.js • Node.js
 
 I build fast, scalable, and user-friendly web applications with modern technologies. I enjoy creating clean, maintainable code, intuitive user interfaces, and automation solutions that solve real-world problems.
 
@@ -16,9 +16,9 @@ I build fast, scalable, and user-friendly web applications with modern technolog
 
 ## 🚀 About Me
 
-I'm a full-stack developer passionate about building modern web applications with **React, Next.js, TypeScript, Node.js, and MongoDB**. I focus on writing clean, maintainable code, creating accessible and responsive interfaces, and delivering great user experiences.
+I'm a software developer passionate about building modern web applications with **React, Next.js, TypeScript, Node.js, and PostgreSQL**. I focus on writing clean, maintainable code, creating accessible and responsive interfaces, and delivering great user experiences.
 
-I enjoy turning ideas into reliable products that solve real-world problems. Alongside web development, I'm exploring **AI automation with n8n and OpenAI APIs**, while continuously improving my knowledge of backend architecture, system design, and scalable application patterns.
+I enjoy turning ideas into reliable products that solve real-world problems while continuously improving my knowledge of backend architecture, system design, and scalable application patterns.
 
 ---
 
@@ -32,7 +32,7 @@ I enjoy turning ideas into reliable products that solve real-world problems. Alo
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-### Frontend
+### Web & UI
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
@@ -53,8 +53,7 @@ I enjoy turning ideas into reliable products that solve real-world problems. Alo
 ### Animation, UI Utilities & Editors
 
 ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white)
-![Recharts](https://img.shields.io/badge/Recharts-8884D8?style=for-the-badge&logo=chartdotjs&logoColor=white)
+![Lucide](https://img.shields.io/badge/Lucide-000000?style=for-the-badge&logo=lucide&logoColor=white)
 ![clsx](https://img.shields.io/badge/clsx-000000?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![date-fns](https://img.shields.io/badge/date--fns-770C56?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![react-datepicker](https://img.shields.io/badge/react--datepicker-2563EB?style=for-the-badge&logo=react&logoColor=white)
@@ -69,8 +68,8 @@ I enjoy turning ideas into reliable products that solve real-world problems. Alo
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-025E8C?style=for-the-badge&logo=fastapi&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -79,6 +78,27 @@ I enjoy turning ideas into reliable products that solve real-world problems. Alo
 ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
 ![Multer](https://img.shields.io/badge/Multer-F46519?style=for-the-badge&logo=npm&logoColor=white)
 ![Nodemailer](https://img.shields.io/badge/Nodemailer-22B573?style=for-the-badge&logo=gmail&logoColor=white)
+
+
+### Machine Learning & Data Science
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+
+
+### Networking & Security
+
+![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=nmap&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
 
 ### Tools & Platforms
 
@@ -96,17 +116,7 @@ I enjoy turning ideas into reliable products that solve real-world problems. Alo
 ![OpenAI](https://img.shields.io/badge/OpenAI_APIs-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![System Design](https://img.shields.io/badge/System_Design-4B5563?style=for-the-badge&logo=blueprint&logoColor=white)
-![Cloud Computing](https://img.shields.io/badge/Cloud_Computing-0089D6?style=for-the-badge&logo=icloud&logoColor=white)
-
----
-
-## 📊 GitHub Analytics
-
-<div>
-
-![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=shushaykebedew&layout=compact&theme=radical&hide_border=true)
-
-</div>
+![AI Engineer](https://img.shields.io/badge/AI_Engineer-6366F1?style=for-the-badge&logo=openai&logoColor=white)
 
 ---
 
